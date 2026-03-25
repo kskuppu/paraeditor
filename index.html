@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>பாரா - Tamil Text Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Latha&family=Noto+Sans+Tamil:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>பாரா</h1>
+            <p class="subtitle">Tamil Text Editor & Analyzer</p>
+        </header>
+
+        <main>
+            <div class="editor-section">
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <span class="label">Word Count</span>
+                        <span id="word-count" class="value">0</span>
+                        <span class="limit">/ 111</span>
+                    </div>
+                </div>
+
+                <div class="input-wrapper">
+                    <textarea id="editor" placeholder="இங்கே தட்டச்சு செய்யவும்... (Type here...)"></textarea>
+                    <div id="analyze-view" class="hidden"></div>
+                </div>
+
+                <div class="controls">
+                    <button id="analyze-btn" class="primary-btn">Analyze</button>
+                    <button id="edit-btn" class="secondary-btn hidden">Back to Edit</button>
+                </div>
+            </div>
+
+            <div id="alerts-container"></div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 பாரா Editor. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
